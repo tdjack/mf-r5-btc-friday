@@ -21,7 +21,7 @@ const call: Call = {
   drift: 0.0314,
   fridayLabel: "next Friday (18 Dec)",
   reason:
-    "post-flush higher lows into thin year-end liquidity favour a short squeeze that stalls just under the round-number magnet",
+    "higher lows after the flush, in thin year-end liquidity, favour a short squeeze stalling under the round-number magnet",
 };
 
 function targetUsd(c: Call): number {
