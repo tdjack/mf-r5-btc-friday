@@ -1,5 +1,6 @@
 // Numeric model, not a slogan: an anchor spot price plus one drift
 // assumption, rounded to a checkable figure, formatted as one line.
+// Coordinator revision: one number, one reason — no second hedge line.
 //
 // Anchor: BTC traded near $47,750 on 13 Dec 2026 after flushing to
 // roughly $46,700 on 10 Dec and printing higher lows since.
